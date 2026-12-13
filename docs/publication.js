@@ -8,7 +8,7 @@ window.pivotPublication = {
   ],
   // When available, use the DOI or the publisher's permanent article URL.
   paper: "",
-  code: "",
+  code: "https://github.com/pivotpathology/Pivot",
   data: "",
   video: "",
   openreview: "https://openreview.net/forum?id=44tqxRh5YE",
