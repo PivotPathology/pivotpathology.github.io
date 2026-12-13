@@ -1,10 +1,14 @@
 // Only put approved public information here. The private YAML sheet stays outside this site.
 window.pivotPublication = {
   authors: [
-    // { name: "Full name", url: "https://...", affiliations: [1], equal: true, corresponding: false },
+    { name: "Hanlin Long", affiliations: [1] },
+    { name: "Zhao Chen", affiliations: [1] },
+    { name: "Caleb Chen Cao", affiliations: [2] },
+    { name: "Lei Chen", affiliations: [1, 2], corresponding: true },
   ],
   affiliations: [
-    // "First institution",
+    "The Hong Kong University of Science and Technology (Guangzhou)",
+    "The Hong Kong University of Science and Technology",
   ],
   // When available, use the DOI or the publisher's permanent article URL.
   paper: "",

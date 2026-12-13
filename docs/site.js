@@ -34,7 +34,11 @@ function publication(info) {
       if (i) byline.append(", ")
       byline.append(name)
     })
-    info.affiliations?.forEach((affiliation, i) => byline.append(element("small", (i + 1) + " " + affiliation)))
+    info.affiliations?.forEach((affiliation, i) => {
+      const row = element("small", undefined, "affiliation")
+      row.append(element("sup", i + 1), affiliation)
+      byline.append(row)
+    })
     const key = []
     if (info.authors.some(a => a.equal)) key.push("* Equal contribution")
     if (info.authors.some(a => a.corresponding)) key.push("† Corresponding author")
